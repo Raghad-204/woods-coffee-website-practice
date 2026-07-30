@@ -1,0 +1,87 @@
+@import url('https://fonts.googleapis.com/css2?family=Barriecito&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Noto+Sans+Syriac:wght@100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=SN+Pro:ital,wght@0,200..900;1,200..900&display=swap');
+*{
+    font-family: "Noto Sans", sans-serif;
+    padding: 0;
+    margin: 0;
+}
+body{
+    /* background-image: linear-gradient(to right, #ca6a49 ,#fcf7f4); */
+    background-image: linear-gradient(to right,rgba(202, 105, 73, 0.97) 30%,#fcf7f49f),
+    url(assets/woods2.jpeg) ;
+    background-position: right center;
+    height: 100vh;
+    /* display: flex; */
+    /* justify-content: center; */
+    /* align-items: center; */
+}
+header{
+    /* background-color: black; */
+    width: 85%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0 0 0;
+}
+
+a{
+    color: white;
+    text-decoration: none;
+}
+.logo{
+    font-size: 30px;
+    font-weight: 300;
+    text-transform: uppercase;
+}
+ul{
+    list-style: none;
+    display: flex;
+    justify-content: space-evenly;
+    width: 60%;
+}
+ul a{
+    border-bottom: 2px solid transparent;   
+}
+ul a:hover{
+    border-bottom-color: white;
+}
+
+.container{
+    /* background-color: antiquewhite;   */
+    margin: auto;
+    width: 95%;
+    height: 660px;
+    display: flex;
+    align-items: center;
+    /* margin: 16rem auto;
+    max-width: 1100px; */
+}
+
+
+/* Contant */
+.content{
+
+    /* background-color: aquamarine; */
+    color: white;
+    width: 50%;
+    padding: 60px;
+}
+h2{
+    font-size: 100px;
+    text-transform: uppercase;
+}
+p{
+    letter-spacing: 2px;
+    line-height: 25px;
+    width: 100%;
+    padding: 20px 0;
+}
+hr{
+    opacity: 20%;
+}
+
+footer {
+  color: #eeeeee;
+  padding: 0.5rem;
+  text-align: center;
+}
